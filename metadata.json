@@ -1,0 +1,5 @@
+{
+  "name": "Kana 2048",
+  "description": "A 2048-style game designed to help you learn Japanese Katakana characters. Combine matching tiles to discover new characters and aim for the highest score!",
+  "requestFramePermissions": []
+}
